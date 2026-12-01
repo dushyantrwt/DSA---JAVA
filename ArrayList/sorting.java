@@ -9,7 +9,7 @@ public class sorting {
         list.add(3);
         list.add(6);
 
-        System.err.println(list);
+        System.out.println(list);
         Collections.sort(list);
         System.out.println(list);
         
